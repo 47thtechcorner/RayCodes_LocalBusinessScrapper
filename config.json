@@ -1,0 +1,6 @@
+{
+    "sector": "Clothing",
+    "region": "Southern Mumbai",
+    "limit": 5,
+    "gemini_model": "gemini-2.5-flash"
+}
